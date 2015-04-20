@@ -23,8 +23,7 @@
 
 
 
-Lidiia Kharko: [Modelidiia](http://www.modelidiia.com/)
-
+Lidiia Kharko: [WWW.MODELIDIIA.COM](http://www.modelidiia.com/)
 
 For  contact me by mail:
 
