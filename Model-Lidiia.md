@@ -1,8 +1,9 @@
+                                           ### Model Lidiia
 
-                                            ### New Face Model
+                                           ## New Face Model
+                                               
 
-
-                                [WWW.MODELIDIIA.COM](http://www.modelidiia.com/)
+                                # [WWW.MODELIDIIA.COM](http://www.modelidiia.com/)
 
          I am not a fatalist, waiting for sky-signs to act, I am an architect of my own fortunes who veni, vidi, vici and everything I have achieved by now is thanks to my determination, hard work and positive attitude to people.
 
@@ -33,6 +34,13 @@ For  contact me by mail:
 ![Model New Face for model agencies, model, fashionweek, modelmodel, photomodel, fashion, lidiiakharko, models, modelo, modello, model lidiia kharko, model Lidiia, modellife, model style, style, modeldress, modelglam, modelhair, fotomodell, Mode, Modelle, foto, vestidoestrella, estilo, elegante, modelli, modeloabito, stelle, mannequin, loveit, élégante, étoiles, modell, paris, nyc, LA, milan, london, berlin, fashionblogger, gerl, topmodel, top, photo, new, face, newface, modeli, modelid, modelidia, photol, photolid, lidiia, lid, mod, photo lidiia.](http://4.bp.blogspot.com/-kk2UCHT9sgI/VSF6nAqVqMI/AAAAAAAAB9Y/e2HnchPFfqY/s1600/Img_438_bw.jpg)
                   Lidiia Kharko: [WWW.MODELIDIIA.COM](http://www.modelidiia.com/)
 	
+
+***
+
+
+
+Model New Face for model agencies, model, fashionweek, modelmodel, photomodel, fashion, lidiiakharko, models, modelo, modello, model lidiia kharko, model Lidiia, modellife, model style, style, modeldress, modelglam, modelhair, fotomodell, Mode, Modelle, foto, vestidoestrella, estilo, elegante, modelli, modeloabito, stelle, mannequin, loveit, élégante, étoiles, modell, paris, nyc, LA, milan, london, berlin, fashionblogger, gerl, topmodel, top, photo, new, face, newface, modeli, modelid, modelidia, photol, photolid, lidiia, lid, mod, photo lidiia.
+#ModelNewFaceformodelagencies,model #fashionweek #modelmodel #photomodel #fashion #lidiiakharko #models #modelo #model lidiiakharko #modelLidiia #modellife #model style #style #modeldress #modelglam #modelhair #fotomodell #Mode #Modelle #modello  #foto #vestidoestrella #estilo #elegante #modelli #modeloabito #stelle #mannequin #loveit #élégante #étoiles #modell #paris #nyc #LA #milan #london #berlin #fashionblogger #gerl #topmodel #top #photo #new #face #newface #modeli #modelid #modelidia #photol #photolid #lidiia #lid #mod #photolidiia.
 
 
 
