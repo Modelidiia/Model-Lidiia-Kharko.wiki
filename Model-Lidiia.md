@@ -8,8 +8,7 @@
 
           A new path for me is modeling. Up to now I have been working in the field where I am implementing my strong leadership skills and responsibility, decision making and problem solving skills, where time management, communication and interpersonal skills, customer orientation and ability to continuously expand knowledge and skills are key factors for success. As it is said, “A job worth doing is a job worth doing well” and making this phrase my principle, I managed to grow from an unexperienced office clerk to the director in 1 year. 
 
-Model New Face for model agencies, model, fashionweek, modelmodel, photomodel, fashion, lidiiakharko, models, modelo, model lidiia kharko, model Lidiia, modellife, model style, style, modeldress, modelglam, modelhair, fotomodell, Mode, Modelle, foto, vestidoestrella, estilo, elegante, modelli, modeloabito, stelle, mannequin, loveit, élégante, étoiles, modell, paris, nyc, LA, milan, london, berlin, fashionblogger, gerl, topmodel, top, photo, new, face, newface, modeli, modelid, modelidia, photol, photolid, lidiia, lid, mod, photo lidiia.
-![](http://3.bp.blogspot.com/-6ei8g2nY8kk/VTDOvrbAYBI/AAAAAAAACEI/jK5OByeJZik/s1600/model%2Bbig%2Bs.jpg)
+![Model New Face for model agencies, model, fashionweek, modelmodel, photomodel, fashion, lidiiakharko, models, modelo, modello, model lidiia kharko, model Lidiia, modellife, model style, style, modeldress, modelglam, modelhair, fotomodell, Mode, Modelle, foto, vestidoestrella, estilo, elegante, modelli, modeloabito, stelle, mannequin, loveit, élégante, étoiles, modell, paris, nyc, LA, milan, london, berlin, fashionblogger, gerl, topmodel, top, photo, new, face, newface, modeli, modelid, modelidia, photol, photolid, lidiia, lid, mod, photo lidiia.](http://3.bp.blogspot.com/-6ei8g2nY8kk/VTDOvrbAYBI/AAAAAAAACEI/jK5OByeJZik/s1600/model%2Bbig%2Bs.jpg)
                         Lidiia Kharko: [WWW.MODELIIDIIA.COM](http://www.modelidiia.com/)
 
 
